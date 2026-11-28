@@ -1,0 +1,358 @@
+{
+  "site": {
+    "name": "Vasundhara Dixit",
+    "email": "vasundhara.dixit.25@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vasundhara-dixit/",
+    "location": "Pune, Maharashtra / India",
+    "year": 2026,
+    "workIntro": "Selected engineering work across agentic AI, intelligent developer tools, quantum machine learning for drug discovery, post-quantum cryptography and self-healing industrial IoT systems.",
+    "highlights": [
+      {
+        "slug": "explainable-ai-zero-trust-iot",
+        "name": "Explainable AI for Zero-Trust Architecture in IoT Networks",
+        "category": "Research & Innovation",
+        "type": "Research Highlight",
+        "summary": "Exploring explainable machine learning techniques to make security decisions in zero-trust IoT environments more transparent, interpretable and trustworthy.",
+        "description": "An exploration of integrating Explainable AI with zero-trust security architectures for IoT networks. The concept focuses on making intelligent threat detection and access-control decisions interpretable using techniques such as SHAP and LIME.",
+        "focusAreas": [
+          "Explainable AI (XAI)",
+          "Zero-Trust Architecture",
+          "IoT Cybersecurity",
+          "SHAP",
+          "LIME",
+          "Interpretable Machine Learning"
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "repomind",
+      "name": "RepoMind",
+      "category": "Agentic AI",
+      "status": "In progress",
+      "featured": true,
+      "technologies": [
+        "Python",
+        "LangGraph",
+        "LLMs",
+        "RAG",
+        "Tree-sitter",
+        "NetworkX",
+        "Celery",
+        "Redis",
+        "Mermaid"
+      ],
+      "summary": "An AI-powered codebase intelligence platform that transforms public GitHub repositories into navigable knowledge systems, enabling context-aware code exploration, dependency analysis and architectural understanding.",
+      "preview": "/images/projects/repomind-preview.png",
+      "cover": "/images/projects/repomind-cover.png",
+      "banner": "/images/projects/repomind-banner.png",
+      "sections": [
+        {
+          "heading": "The problem: Understanding complex codebases",
+          "body": [
+            "Understanding an unfamiliar codebase requires developers to navigate multiple files, trace dependencies and manually reconstruct architectural relationships. Traditional code search tools often lack the broader context needed to understand how different components interact.",
+            "RepoMind addresses this challenge by combining structural code analysis, knowledge graphs and retrieval-augmented generation to create a context-aware representation of software repositories."
+          ]
+        },
+        {
+          "heading": "Codebase intelligence and structural analysis",
+          "body": [
+            "The platform uses Tree-sitter to parse source code into abstract syntax trees, extracting structural information about functions, classes, modules and their relationships.",
+            "NetworkX-based knowledge graphs represent connections and dependencies across the repository, providing a structured foundation for code navigation, dependency tracing and impact analysis."
+          ]
+        },
+        {
+          "heading": "Agentic reasoning and retrieval",
+          "body": [
+            "LangGraph-based agents coordinate specialized code-understanding workflows, enabling repository exploration, contextual question answering and dependency analysis.",
+            "Retrieval-augmented generation connects language models with repository-specific context, helping produce responses grounded in the actual source code rather than relying solely on the model's pretrained knowledge."
+          ]
+        },
+        {
+          "heading": "Architecture visualization",
+          "body": [
+            "RepoMind is being developed to automatically generate Mermaid-based architecture and execution diagrams, translating complex code relationships into visual representations that are easier to understand.",
+            "Asynchronous task processing using Celery and Redis supports background repository analysis and computationally intensive workflows."
+          ]
+        },
+        {
+          "heading": "Engineering focus",
+          "body": [
+            "The primary engineering focus is building a modular, multilingual code intelligence system that combines deterministic structural analysis with LLM-powered reasoning.",
+            "The project explores how agentic workflows and software knowledge graphs can improve developer productivity and reduce the effort required to understand unfamiliar systems."
+          ]
+        }
+      ],
+      "gallery": [
+        "/images/projects/repomind-1.jpg",
+        "/images/projects/repomind-2.jpg",
+        "/images/projects/repomind-3.jpg"
+      ]
+    },
+    {
+      "slug": "pipotter",
+      "name": "PipOtter",
+      "category": "AI / DevOps",
+      "status": "Built",
+      "featured": true,
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Mistral",
+        "LLMs",
+        "Docker",
+        "PostgreSQL",
+        "GitHub Actions",
+        "Grafana",
+        "CI/CD"
+      ],
+      "summary": "An LLM-powered CI/CD pipeline orchestration platform that diagnoses pipeline failures, generates remediation strategies and coordinates automated recovery workflows.",
+      "preview": "/images/projects/pipotter-preview.png",
+      "cover": "/images/projects/pipotter-cover.png",
+      "banner": "/images/projects/pipotter-banner.png",
+      "sections": [
+        {
+          "heading": "The problem: Beyond traditional CI/CD monitoring",
+          "body": [
+            "Traditional CI/CD pipelines can identify failed builds but often leave developers responsible for investigating logs, identifying root causes and manually implementing fixes.",
+            "PipOtter explores an intelligent approach to pipeline recovery by introducing LLM-powered failure diagnosis and automated remediation workflows into the development lifecycle."
+          ]
+        },
+        {
+          "heading": "Intelligent failure diagnosis",
+          "body": [
+            "The platform processes pipeline execution information and failure logs to identify potential causes of unsuccessful builds.",
+            "Mistral-powered language model workflows interpret failure context and generate structured diagnostic outputs, helping translate raw pipeline errors into actionable engineering insights."
+          ]
+        },
+        {
+          "heading": "Automated remediation and orchestration",
+          "body": [
+            "PipOtter coordinates retry, remediation and escalation workflows based on the diagnosis and validation of proposed fixes.",
+            "Structured outputs and validation mechanisms help ensure that generated remediation actions follow an expected format and can be evaluated before execution.",
+            "The orchestration layer is designed to reduce repetitive debugging work while retaining controlled recovery and escalation paths when automated remediation is unsuccessful."
+          ]
+        },
+        {
+          "heading": "Observability and monitoring",
+          "body": [
+            "Grafana dashboards provide visibility into pipeline execution, remediation activity and system behaviour.",
+            "FastAPI provides the backend service layer, while Docker supports containerized execution and PostgreSQL manages persistent application data."
+          ]
+        },
+        {
+          "heading": "Engineering outcomes",
+          "body": [
+            "The project evaluation recorded a 86.3% automated fix rate at 88% confidence.",
+            "The implementation demonstrates how LLM-based reasoning can be integrated with conventional CI/CD infrastructure to move from passive failure monitoring towards intelligent, partially autonomous pipeline recovery."
+          ]
+        }
+      ],
+      "gallery": []
+    },
+    {
+      "slug": "qrucible",
+      "name": "Qrucible",
+      "category": "Quantum ML / Drug Discovery",
+      "status": "In progress",
+      "featured": true,
+      "technologies": [
+        "Python",
+        "RDKit",
+        "scikit-learn",
+        "XGBoost",
+        "SHAP",
+        "Qiskit",
+        "Streamlit",
+        "ChEMBL",
+        "RCSB PDB API"
+      ],
+      "summary": "A hybrid quantum-classical drug discovery platform that screens EGFR kinase inhibitor candidates with classical machine learning, applies scientist-defined constraints and objectives, and refines a shortlist using VQE, QAOA and annealing-based quantum modules.",
+      "preview": "/images/projects/qrucible-preview.png",
+      "cover": "/images/projects/qrucible_cover.png",
+      "banner": "/images/projects/qrucible-banner.png",
+      "sections": [
+        {
+          "heading": "The problem: Broad screening versus accurate physics",
+          "body": [
+            "Early-stage drug discovery has to triage thousands of candidate molecules cheaply, while the most accurate quantum-chemistry methods are far too expensive to run on every compound.",
+            "Qrucible explores a funnel architecture: fast classical machine learning screens a large candidate pool, and only a small shortlist is passed to quantum-algorithm refinement."
+          ]
+        },
+        {
+          "heading": "Classical ML screening pipeline",
+          "body": [
+            "The pipeline pulls 16,449 EGFR kinase bioactivity records from ChEMBL and cleans them to 9,224 unique compounds through salt removal, charge neutralization, standardization, de-duplication and size filtering.",
+            "RDKit generates physicochemical descriptors and 2048-bit Morgan fingerprints, which feed Random Forest and XGBoost models combined into an ensemble.",
+            "Switching from descriptors to fingerprints raised held-out test R² from 0.38 to 0.64 with a Pearson correlation of 0.80. SHAP-based feature attribution and ensemble-variance uncertainty estimation were built into the analysis modules."
+          ]
+        },
+        {
+          "heading": "Scientist-configurable screening",
+          "body": [
+            "A researcher defines the target type and PDB ID, with live metadata retrieval from the RCSB PDB API, along with a session objective.",
+            "Molecular constraints such as molecular weight range, LogP, hydrogen-bond donors and acceptors and a synthetic accessibility limit are enforced as hard filters, so molecules that fail are removed before ranking.",
+            "Adjustable weights across activity, drug-likeness, synthetic accessibility and constraint satisfaction drive a multi-objective score, and the top 10 candidates are handed to the quantum stage."
+          ]
+        },
+        {
+          "heading": "Quantum refinement modules",
+          "body": [
+            "Three independent modules analyse the shortlist. A Variational Quantum Eigensolver computes ground-state energy using Qiskit, QAOA encodes activity, drug-likeness and synthesizability into a Pauli cost Hamiltonian optimized with COBYLA, and simulated annealing over an Ising Hamiltonian explores conformational energy landscapes.",
+            "Their outputs are combined into a quantum score that re-ranks the candidates and produces a final recommendation with a per-method breakdown. All quantum computation currently runs on simulators."
+          ]
+        },
+        {
+          "heading": "Engineering challenge: isolating native libraries",
+          "body": [
+            "Running Qiskit and RDKit inside the Streamlit server process caused intermittent segmentation faults that no Python exception handler could catch.",
+            "The same quantum loop ran cleanly as a standalone script, which pointed to a native-library conflict inside the web process rather than a bug in the algorithms.",
+            "The fix was architectural: quantum analysis now runs in a separate worker subprocess that exchanges JSON with the app, with UTF-8 handling enforced across the process boundary. After this change the full multi-candidate analysis completed reliably."
+          ]
+        },
+        {
+          "heading": "Current state and next steps",
+          "body": [
+            "The quantum components are a proof-of-concept of how quantum results integrate with classical rankings. The VQE module currently uses a fixed H2 Hamiltonian as a baseline rather than a per-molecule one.",
+            "Planned work includes per-candidate Hamiltonian generation, a feedback loop in which quantum outputs retrain the classical models, and execution on real quantum hardware."
+          ]
+        }
+      ],
+      "gallery": []
+    },
+    {
+      "slug": "crisp-pqc",
+      "name": "CRISP-PQC",
+      "category": "Embedded Systems / Cryptography",
+      "status": "Patent filed",
+      "featured": true,
+      "technologies": [
+        "C",
+        "Python",
+        "ATmega328P",
+        "ML-KEM",
+        "Kyber",
+        "Number Theoretic Transform",
+        "DAG Scheduling",
+        "Embedded Systems"
+      ],
+      "summary": "A memory-aware execution framework for ML-KEM post-quantum cryptographic operations, designed to bring quantum-resistant cryptography to highly resource-constrained microcontrollers.",
+      "preview": "/images/projects/crisp-pqc-preview.png",
+      "cover": "/images/projects/crisp-pqc-preview.png",
+      "banner": "/images/projects/crisp-pqc-banner.png",
+      "sections": [
+        {
+          "heading": "The problem: Post-quantum cryptography on constrained devices",
+          "body": [
+            "The transition towards post-quantum cryptography introduces computational and memory challenges for embedded devices with limited RAM and processing capabilities.",
+            "ML-KEM, standardized by NIST for quantum-resistant key encapsulation, involves computationally intensive polynomial operations and intermediate data structures that can exceed the available working memory of small microcontrollers.",
+            "CRISP-PQC investigates memory-aware execution scheduling to make these cryptographic operations more practical on resource-constrained IoT hardware."
+          ]
+        },
+        {
+          "heading": "Memory-aware scheduling architecture",
+          "body": [
+            "The framework models ML-KEM sub-operations as a directed acyclic graph (DAG), representing computational dependencies between individual tasks.",
+            "A cost-per-byte heuristic guides runtime scheduling decisions, prioritizing execution strategies that reduce simultaneous intermediate memory requirements.",
+            "Rather than requiring the entire computation to remain resident in memory, the scheduler coordinates operations according to their dependencies and available working-set capacity."
+          ]
+        },
+        {
+          "heading": "Cryptographic implementation",
+          "body": [
+            "The implementation includes a Cooley–Tukey Number Theoretic Transform over the finite field Z3329, supporting polynomial arithmetic required by ML-KEM.",
+            "The cryptographic sub-operations were implemented and tested in C, with Python-based validation used to verify execution correctness."
+          ]
+        },
+        {
+          "heading": "Validation and performance",
+          "body": [
+            "The framework was evaluated on an ATmega328P microcontroller with a tightly constrained memory budget.",
+            "The memory-aware scheduling approach reduced the working-set requirement from approximately 1.5 KB to 400 bytes, representing roughly a 74% reduction.",
+            "Byte-exact output verification succeeded in 55 out of 55 trials across 11 different memory budgets."
+          ]
+        },
+        {
+          "heading": "Research contribution",
+          "body": [
+            "CRISP-PQC demonstrates a resource-aware approach to executing post-quantum cryptographic workloads on small embedded platforms.",
+            "The work combines cryptographic implementation, dependency-aware scheduling and embedded memory optimization. A patent has been filed for the project."
+          ]
+        }
+      ],
+      "gallery": []
+    },
+    {
+      "slug": "edge-heal-iot",
+      "name": "Edge-Heal-IoT",
+      "category": "Industrial IoT / AI",
+      "status": "Built",
+      "featured": true,
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "EMQX",
+        "MQTT",
+        "Redis",
+        "TimescaleDB",
+        "React",
+        "Isolation Forest",
+        "MAPE-K",
+        "Docker"
+      ],
+      "summary": "A self-healing industrial IoT platform combining edge intelligence, anomaly detection and automated recovery mechanisms to improve the resilience and reliability of connected industrial systems.",
+      "preview": "/images/projects/edge-heal-preview.png",
+      "cover": "/images/projects/edge-heal-cover.png",
+      "banner": "/images/projects/edge-heal-banner.png",
+      "sections": [
+        {
+          "heading": "The problem: Resilience in industrial IoT",
+          "body": [
+            "Industrial IoT environments consist of interconnected devices, sensors and services that continuously exchange operational data. Unexpected anomalies, communication failures and component degradation can disrupt operations and require manual intervention.",
+            "Edge-Heal-IoT explores an intelligent monitoring and recovery architecture that can identify abnormal system behaviour and coordinate corrective actions with minimal human intervention."
+          ]
+        },
+        {
+          "heading": "Real-time IoT data architecture",
+          "body": [
+            "The platform uses EMQX and MQTT-based messaging to support communication between IoT components and backend services.",
+            "FastAPI provides the backend API layer, while Redis supports fast data access and TimescaleDB provides time-series data storage for operational monitoring and historical analysis.",
+            "A React-based dashboard provides a centralized interface for monitoring device health, operational metrics and system status."
+          ]
+        },
+        {
+          "heading": "Edge intelligence and anomaly detection",
+          "body": [
+            "Isolation Forest-based anomaly detection is used to identify unusual patterns in incoming industrial telemetry.",
+            "The detection layer focuses on identifying deviations in operational behaviour that may indicate abnormal device conditions or emerging system failures.",
+            "Edge-oriented intelligence helps bring monitoring and decision-making closer to the data source, supporting responsive industrial monitoring."
+          ]
+        },
+        {
+          "heading": "MAPE-K based self-healing architecture",
+          "body": [
+            "The self-healing framework follows the MAPE-K control loop: Monitor, Analyze, Plan, Execute and Knowledge.",
+            "The Monitor component observes system telemetry and operational health. Analyze evaluates detected anomalies and potential failures. Plan determines suitable recovery actions, while Execute coordinates the selected remediation.",
+            "The Knowledge component maintains the information required for monitoring, analysis and recovery decisions, allowing the system to operate through a structured feedback loop."
+          ]
+        },
+        {
+          "heading": "Recovery and system resilience",
+          "body": [
+            "The architecture explores automated recovery mechanisms, including service recovery, OTA rollback and secure communication between system components.",
+            "The objective is to reduce manual intervention, improve fault tolerance and maintain operational continuity across distributed IoT environments."
+          ]
+        },
+        {
+          "heading": "Engineering focus",
+          "body": [
+            "Edge-Heal-IoT combines industrial messaging infrastructure, time-series analytics, machine learning and feedback-driven automation into a unified platform.",
+            "The project explores how self-healing principles can be applied to industrial IoT environments to create systems that can monitor their own health, detect abnormal behaviour and coordinate recovery actions."
+          ]
+        }
+      ],
+      "gallery": []
+    }
+  ]
+}

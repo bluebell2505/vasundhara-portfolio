@@ -1,0 +1,12 @@
+/* Highlights collage */
+.hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 18px;align-items:start;padding:0 8px 90px;margin-top:80px}
+.hl-card{padding:22px;border-radius:26px;border:1px solid rgba(255,255,255,.1);transform:translateY(var(--y)) rotate(var(--r));transition:transform .45s cubic-bezier(.22,1,.36,1);will-change:transform;position:relative}
+.hl-card:hover{transform:translateY(calc(var(--y) - 14px)) rotate(0deg);z-index:2}
+/* Awards */
+.arow{display:grid;grid-template-columns:130px 1.1fr 1fr 80px;gap:24px;padding:34px 0;border-top:1px solid #111;align-items:start}
+.ayear{text-align:right}
+@media (max-width:719px){
+  .hl-grid{grid-template-columns:1fr;padding-bottom:20px}
+  .hl-card,.hl-card:hover{transform:none}
+  .arow{grid-template-columns:1fr;gap:12px}.ayear{text-align:left}
+}

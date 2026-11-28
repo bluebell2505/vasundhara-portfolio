@@ -1,0 +1,54 @@
+{
+  "skills": [
+    { "name": "Agentic AI", "tools": "LLMs, LangGraph, RAG, MCP and context engineering." },
+    { "name": "Software", "tools": "Python, C, C++, Java, React, Node.js and FastAPI." },
+    { "name": "Cloud & DevOps", "tools": "Docker, AWS, GCP, CI/CD, GitHub Actions and Grafana." },
+    { "name": "Data & ML", "tools": "PyTorch, NLP, PostgreSQL, MongoDB and ChromaDB." }
+  ],
+  "experience": {
+    "heading": "Learning through building.",
+    "items": [
+      { "text": "Built data-collection pipelines for AI-driven third-party risk assessment and production-oriented GenAI workflows with prompt versioning, evaluation and output validation.", "company": "Synclature", "role": "AIML Intern / Sep 2025 – Feb 2026" },
+      { "text": "Developed an industrial anomaly-detection system from raw machinery audio and a Plotly diagnostic dashboard for non-technical operations teams.", "company": "Two Registers Pvt. Ltd.", "role": "Research & ML Intern / Jul – Nov 2025" },
+      { "text": "Presented and published research on Parkinson’s disease detection using 2D MRI scans, achieving 0.89 AUC with a custom CNN.", "company": "12th IET International Symposium", "role": "University of Bahrain / 2025" }
+    ]
+  },
+  "about": {
+    "heading": "AI engineer. Software builder. Curious by default.",
+    "text": "I’m pursuing a B.Tech in Computer Science & Engineering at VIIT Pune, with specializations in IoT, Cyber Security and Blockchain. My work spans enterprise GenAI, industrial anomaly detection and resource-constrained computing.",
+    "image": "/images/4.png",
+    "caption": "AI & Software Engineer / Pune",
+    "stats": [
+      { "value": "auto", "label": "Projects delivered", "red": true },
+      { "value": "02", "label": "Industry internships" },
+      { "value": "01", "label": "Published paper" }
+    ]
+  },
+
+  "highlights": {
+    "heading": "Research, leadership & learning.",
+    "intro": "Research, industry experience, leadership and continued learning.",
+    "items": [
+      { "slug": "parkinsons-detection-cnn", "tag": "Research", "title": "Parkinson’s detection with CNNs", "blurb": "A custom CNN reached 0.89 AUC on 2D MRI scans.", "cover": "/images/highlights/parkinsons-detection-cover.png", "color": "#EDEBE6", "ink": "#0a0a0a" },
+      { "slug": "enterprise-genai-workflows", "tag": "Experience", "title": "Building enterprise GenAI workflows", "blurb": "AI/ML internship at Synclature, Sep 2025 – Feb 2026.", "cover": "/images/highlights/enterprise-genai-workflows.jpg", "color": "#FF2B0A", "ink": "#0a0a0a" },
+      { "slug": "industrial-anomalies", "tag": "Experience", "title": "Worked for industrial anomaly detection", "blurb": "ML research internship at Two Registers, Jul – Nov 2025.", "cover": "/images/highlights/industrial-anomalies.jpg", "color": "#2b302d", "ink": "#EDEBE6" },
+      { "slug": "technical-community", "tag": "Leadership", "title": "Leading a technical community", "blurb": "Vice Chair of the IEEE Sensor Council at VIIT Pune.", "cover": "/images/highlights/technical-community.jpg", "color": "#C4776A", "ink": "#F7E6CF" },
+      { "slug": "entrepreneurship", "tag": "Leadership", "title": "Entrepreneurship beyond engineering", "blurb": "From VISHWAPRENEUR ’25 to founding Frangos.", "cover": "/images/highlights/entrepreneurship.jpg", "color": "#E9A07F", "ink": "#7A1F3D" },
+      { "slug": "continuous-learning", "tag": "Learning", "title": "A foundation in continuous learning", "blurb": "Computer science at VIIT Pune, supported by professional certifications.", "cover": "/images/highlights/continuous-learning.jpg", "color": "#F8F5C8", "ink": "#6B4A0B" }
+    ]
+  },
+
+  "awards": {
+    "heading": "Awards",
+    "items": [
+      { "type": "Patent", "title": "Patent filed: CRISP-PQC", "text": "Resource-aware post-quantum cryptography for ATmega328P-class embedded systems, using ML-KEM (Kyber) with a number theoretic transform.", "year": "2026" },
+      { "type": "Publication", "title": "12th IET International Symposium", "text": "Presented and published CNN-based Parkinson’s disease detection research on 2D MRI scans, reaching 0.89 AUC.", "year": "2025" },
+      { "type": "Entrepreneurship", "title": "2nd Position at Agnitio: A BPlan Competition", "text": "Bagged Cashprize, VC Mentorship and funding for Frangos.", "year": "2025" },
+      { "type": "Entrepreneurship", "title": "2nd Position at Innovatio:A BPlan Competition", "text": "Bagged VC Mentorship and Cashprize", "year": "2025" }
+    ]
+  },
+  "contact": {
+    "heading": "Let’s build something useful.",
+    "focus": "Agentic AI, LLM applications, MLOps and software systems."
+  }
+}
