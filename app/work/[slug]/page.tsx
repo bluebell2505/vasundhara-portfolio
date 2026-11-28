@@ -11,13 +11,15 @@ export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }))
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }) {
-  const p = getProject(params.slug)
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params
+  const p = getProject(slug)
   return { title: p ? p.name + " — Vasundhara Dixit" : "Work" }
 }
 
-export default function ProjectPage({ params }: { params: { slug: string } }) {
-  const p = getProject(params.slug)
+export default async function ProjectPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params
+  const p = getProject(slug)
   if (!p) notFound()
   const label: React.CSSProperties = { ...micro, color: "#8a8883", marginBottom: 6 }
   return (

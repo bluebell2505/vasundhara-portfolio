@@ -7,15 +7,16 @@
     "start": "next start"
   },
   "dependencies": {
-    "framer-motion": "^11.11.0",
-    "next": "14.2.15",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "framer-motion": "^14.14.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^18",
-    "typescript": "^5"
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
   },
   "version": "1.0.0",
   "description": "1. `npm install && npm run dev` 2. Images: hero `public/images/1.jpg`..`9.jpg`, about `public/images/about.jpg`, projects `public/images/projects/`, highlights `public/images/highlights/<slug>.jpg` (missing ones show gradients). 3. Content: `data/projects.json` (work) and `data/content.json` (skills, experience, about, highlights, contact). 4. Contact form: create a Google Sheet, open Extensions > Apps Script, paste `google-apps-script.gs` (set SECRET), deploy as a Web app (access: Anyone), then copy `.env.example` to `.env.local` and fill the URL + secret. Each submission is appended to the sheet and emailed to you. Add the same env vars in your host (e.g. Vercel). Routes: `/`, `/work`, `/work/<slug>`, `/highlights`, `/highlights/<slug>`.",

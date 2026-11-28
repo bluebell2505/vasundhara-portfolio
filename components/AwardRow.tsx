@@ -22,14 +22,18 @@ export default function AwardRow({ a, i, line }: { a: Award; i: number; line: st
         {...(reduce ? {} : { initial: { scaleX: 0 }, whileInView: { scaleX: 1 }, viewport: VIEW, transition: { duration: 1.1, ease: EASE, delay: i * 0.05 } })}
       />
       <div className="arow">
-        <motion.span {...fade(0.15)} style={{ ...micro, fontSize: 11, color: ACCENT }}>({a.type})</motion.span>
+        <span style={{ ...micro, fontSize: 11, color: ACCENT }}>
+          <motion.span {...fade(0.15)} style={{ display: "inline-block" }}>({a.type})</motion.span>
+        </span>
         <h3 style={{ margin: 0, fontWeight: 800, fontSize: "clamp(22px,2.2vw,38px)", lineHeight: 1.02, letterSpacing: "-0.045em" }}>
           <RevealText text={a.title} delay={0.2} />
         </h3>
         <p style={{ margin: 0, fontSize: 16, lineHeight: 1.5, maxWidth: 480 }}>
           <ScrollFill text={a.text} />
         </p>
-        <motion.span {...fade(0.35)} className="ayear" style={{ ...micro, fontSize: 11 }}>{a.year}</motion.span>
+        <span className="ayear" style={{ ...micro, fontSize: 11 }}>
+          <motion.span {...fade(0.35)} style={{ display: "inline-block" }}>{a.year}</motion.span>
+        </span>
       </div>
     </div>
   )
