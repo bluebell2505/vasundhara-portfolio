@@ -38,19 +38,59 @@
     ]
   },
 
-  "awards": {
-    "heading": "Achievements & Certifications.",
-    "items": [
-      { "type": "Patent", "title": "Patent filed: CRISP-PQC", "text": "Resource-aware post-quantum cryptography for ATmega328P-class embedded systems, using ML-KEM (Kyber) with a number theoretic transform.", "year": "2026" },
-      { "type": "Publication", "title": "12th IET International Symposium", "text": "Presented and published CNN-based Parkinson’s disease detection research on 2D MRI scans, reaching 0.89 AUC.", "year": "2025" },
-      { "type": "Certification", "title": "Oracle Certified GenAI Professional", "text": "Received the Best Paper Award for CNN-based Parkinson’s disease detection research.", "year": "2025" },
-      { "type": "Certification", "title": "Oracle Certified DevOps Professional", "text": "Received the Best Paper Award for CNN-based Parkinson’s disease detection research.", "year": "2025" },
-      { "type": "Certification", "title": "Oracle Certified Associate AI Foundation", "text": "Received the Best Paper Award for CNN-based Parkinson’s disease detection research.", "year": "2025" },
-      { "type": "Certification", "title": "IBM Certified Product Manager", "text": "Received the Best Paper Award for CNN-based Parkinson’s disease detection research.", "year": "2025" },
-      { "type": "Entrepreneurship", "title": "2nd Position at Agnitio: A BPlan Competition", "text": "Bagged Cashprize, VC Mentorship and funding for Frangos.", "year": "2025" },
-      { "type": "Entrepreneurship", "title": "2nd Position at Innovatio:A BPlan Competition", "text": "Bagged VC Mentorship and Cashprize", "year": "2025" }
-    ]
-  },
+"awards": {
+  "heading": "Achievements & Certifications.",
+  "items": [
+    {
+      "type": "Patent",
+      "title": "Patent filed: CRISP-PQC",
+      "text": "Resource-aware post-quantum cryptography for ATmega328P-class embedded systems, using ML-KEM (Kyber) with a number theoretic transform.",
+      "year": "2026"
+    },
+    {
+      "type": "Publication",
+      "title": "12th IET International Symposium",
+      "text": "Presented and published CNN-based Parkinson’s disease detection research on 2D MRI scans, reaching 0.89 AUC.",
+      "year": "2025"
+    },
+    {
+      "type": "Certification",
+      "title": "Oracle Certified GenAI Professional",
+      "text": "Demonstrated expertise in generative AI concepts, LLM-based applications, and applying GenAI technologies to practical use cases.",
+      "year": "2025"
+    },
+    {
+      "type": "Certification",
+      "title": "Oracle Certified DevOps Professional",
+      "text": "Validated knowledge of DevOps practices, CI/CD pipelines, automation, software delivery, and development operations.",
+      "year": "2025"
+    },
+    {
+      "type": "Certification",
+      "title": "Oracle Certified Associate AI Foundation",
+      "text": "Established foundational knowledge of artificial intelligence, machine learning concepts, and their real-world applications.",
+      "year": "2025"
+    },
+    {
+      "type": "Certification",
+      "title": "IBM Certified Product Manager",
+      "text": "Developed a foundation in product strategy, lifecycle management, stakeholder alignment, and translating business needs into product outcomes.",
+      "year": "2025"
+    },
+    {
+      "type": "Entrepreneurship",
+      "title": "2nd Position at Agnitio: A B-Plan Competition",
+      "text": "Secured second place with Frangos, winning a cash prize, venture capital mentorship, and funding support for the startup.",
+      "year": "2025"
+    },
+    {
+      "type": "Entrepreneurship",
+      "title": "2nd Position at Innovatio: A B-Plan Competition",
+      "text": "Earned second place for Frangos, securing a cash prize and valuable mentorship from venture capital professionals.",
+      "year": "2025"
+    }
+  ]
+},
   "contact": {
     "heading": "Let’s build something useful.",
     "focus": "Agentic AI, LLM applications, MLOps and software systems."
