@@ -2,6 +2,7 @@
 import * as React from "react"
 import { useEffect, useRef, useState } from "react"
 import { motion, useMotionValueEvent, useReducedMotion, useScroll, useSpring, useTransform } from "framer-motion"
+import { site } from "@/lib/projects"
 
 const TONES = [
   "linear-gradient(160deg,#27352f 0%,#0c110f 100%)",
@@ -169,7 +170,15 @@ export default function Tunnel({ images }: { images: string[] }) {
             {location}<br />{coordinates}
           </motion.p>
         </div>
-
+        <motion.div
+          style={{ position: "absolute", top: compact ? 20 : 24, left: compact ? 20 : 24, display: "flex", gap: 18, opacity: blurbOpacity, visibility: metaVisibility, zIndex: 5 }}
+        >
+          {[["GitHub", site.github], ["LinkedIn", site.linkedin]].map(([label, href]) => (
+            <a key={label} href={href} target="_blank" rel="noopener noreferrer" className="lnk" style={{ ...micro, color: accent }}>
+              {label} ↗
+            </a>
+          ))}
+        </motion.div>
         <motion.div style={{ position: "absolute", inset: 0, background: endColor, opacity: endOpacity, pointerEvents: "none" }} />
       </div>
     </div>

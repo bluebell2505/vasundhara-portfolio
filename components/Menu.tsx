@@ -2,6 +2,7 @@
 import { useState } from "react"
 import Link from "next/link"
 import { mono } from "@/lib/ui"
+import { site } from "@/lib/projects"
 
 const LINKS = [
   { label: "Home", href: "/" },
@@ -22,6 +23,10 @@ export default function Menu() {
               {l.label}
             </Link>
           ))}
+          <div style={{ marginTop: 40, display: "flex", gap: 24, fontFamily: mono, fontSize: 12, letterSpacing: "0.05em", textTransform: "uppercase", color: "#EDEBE6" }}>
+            <a href={site.github} target="_blank" rel="noopener noreferrer" className="lnk">GitHub ↗</a>
+            <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="lnk">LinkedIn ↗</a>
+          </div>
         </nav>
       )}
       <button onClick={() => setOpen(!open)} aria-label="Toggle menu"

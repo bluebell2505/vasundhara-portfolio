@@ -12,6 +12,10 @@ export default function Footer({ tone = "dark" }: { tone?: "dark" | "red" }) {
         <span>{site.location}</span>
         <a href={"mailto:" + site.email} className="lnk">{site.email}</a>
       </div>
+      <div style={{ ...micro, display: "flex", gap: 24, marginTop: 14 }}>
+        <a href={site.github} target="_blank" rel="noopener noreferrer" className="lnk">GitHub ↗</a>
+        <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="lnk">LinkedIn ↗</a>
+      </div>
       <div style={{ ...giant, color: red ? "#0a0a0a" : ACCENT, fontSize: red ? "13vw" : "11.4vw", margin: "36px 0 -1vw", paddingBottom: "1vw" }}><RevealText text="Vasundhara" by="char" /></div>
     </footer>
   )

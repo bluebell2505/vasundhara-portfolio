@@ -25,6 +25,13 @@ export default function Contact() {
                 : <p style={{ margin: 0, fontWeight: r.small ? 500 : 800, fontSize: r.small ? 20 : "clamp(22px,2.2vw,36px)", letterSpacing: "-0.03em", maxWidth: 420 }}>{r.value}</p>}
             </div>
           ))}
+          <div>
+            <p style={{ ...micro, fontSize: 11, opacity: 0.7, marginBottom: 8 }}>(04) Elsewhere</p>
+            <div style={{ display: "flex", gap: 28, fontWeight: 800, fontSize: "clamp(22px,2.2vw,36px)", letterSpacing: "-0.04em" }}>
+              <a href={site.github} target="_blank" rel="noopener noreferrer" className="lnk">GitHub ↗</a>
+              <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="lnk">LinkedIn ↗</a>
+            </div>
+          </div>
         </div>
         <ContactForm />
       </div>
