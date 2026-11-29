@@ -13,17 +13,30 @@ export default function WorkList() {
   const pv = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    let x = 0, y = 0, cx = 0, cy = 0, raf = 0
-    const move = (e: MouseEvent) => { x = e.clientX; y = e.clientY }
-    const tick = () => {
-      cx += (x - cx) * 0.18; cy += (y - cy) * 0.18
-      if (pv.current) pv.current.style.transform = `translate(${cx + 48}px,${cy - 157}px)`
-      raf = requestAnimationFrame(tick)
-    }
-    window.addEventListener("mousemove", move)
+  let x = -1, y = -1, cx = 0, cy = 0, raf = 0, queued = false
+  const check = () => {
+    queued = false
+    const row = document.elementFromPoint(x, y)?.closest<HTMLElement>("[data-idx]")
+    setActive(row ? Number(row.dataset.idx) : null)
+  }
+  const move = (e: MouseEvent) => { x = e.clientX; y = e.clientY }
+  const onScroll = () => {
+    if (!queued) { queued = true; requestAnimationFrame(check) }
+  }
+  const tick = () => {
+    cx += (x - cx) * 0.25; cy += (y - cy) * 0.25
+    if (pv.current) pv.current.style.transform = `translate(${cx + 48}px,${cy - 157}px)`
     raf = requestAnimationFrame(tick)
-    return () => { window.removeEventListener("mousemove", move); cancelAnimationFrame(raf) }
-  }, [])
+  }
+  window.addEventListener("mousemove", move)
+  window.addEventListener("scroll", onScroll, { passive: true })
+  raf = requestAnimationFrame(tick)
+  return () => {
+    window.removeEventListener("mousemove", move)
+    window.removeEventListener("scroll", onScroll)
+    cancelAnimationFrame(raf)
+  }
+}, [])
 
   const list = projects.filter((p) => cat === "All" || p.category === cat)
   const current = active !== null ? projects[active] : null
@@ -38,7 +51,7 @@ export default function WorkList() {
       </div>
       <div style={{ borderBottom: "1px solid rgba(237,235,230,.22)" }}>
         {list.map((p) => (
-          <Link key={p.slug} href={"/work/" + p.slug} className="row" data-cursor="project"
+          <Link key={p.slug} href={"/work/" + p.slug} className="row" data-cursor="project" data-idx={projects.indexOf(p)}
             onMouseEnter={() => setActive(projects.indexOf(p))} onMouseLeave={() => setActive(null)}>
             <span style={micro}>{String(projects.indexOf(p) + 1).padStart(2, "0")}</span>
             <span style={{ fontWeight: 800, fontSize: "clamp(26px,2.3vw,44px)", letterSpacing: "-0.04em", textTransform: "uppercase", lineHeight: 1 }}>{p.name}</span>

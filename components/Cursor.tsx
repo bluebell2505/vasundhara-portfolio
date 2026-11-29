@@ -5,19 +5,34 @@ export default function Cursor() {
   const ref = useRef<HTMLDivElement>(null)
   const [hover, setHover] = useState(false)
   useEffect(() => {
-    let x = -80, y = -80, cx = x, cy = y, raf = 0
-    const move = (e: MouseEvent) => { x = e.clientX; y = e.clientY }
-    const over = (e: MouseEvent) => setHover(!!(e.target as HTMLElement).closest?.('[data-cursor="project"]'))
-    const tick = () => {
-      cx += (x - cx) * 0.2; cy += (y - cy) * 0.2
-      if (ref.current) ref.current.style.transform = `translate(${cx}px,${cy}px)`
-      raf = requestAnimationFrame(tick)
-    }
-    window.addEventListener("mousemove", move)
-    window.addEventListener("mouseover", over)
+  let x = -1, y = -1, cx = -80, cy = -80, raf = 0, queued = false
+  const SEL = '[data-cursor="project"]'
+  const check = () => {
+    queued = false
+    const el = document.elementFromPoint(x, y)
+    setHover(!!el?.closest(SEL))
+  }
+  const move = (e: MouseEvent) => {
+    x = e.clientX; y = e.clientY
+    setHover(!!(e.target as HTMLElement).closest?.(SEL))
+  }
+  const onScroll = () => {
+    if (!queued) { queued = true; requestAnimationFrame(check) }
+  }
+  const tick = () => {
+    cx += (x - cx) * 0.3; cy += (y - cy) * 0.3
+    if (ref.current) ref.current.style.transform = `translate(${cx}px,${cy}px)`
     raf = requestAnimationFrame(tick)
-    return () => { window.removeEventListener("mousemove", move); window.removeEventListener("mouseover", over); cancelAnimationFrame(raf) }
-  }, [])
+  }
+  window.addEventListener("mousemove", move)
+  window.addEventListener("scroll", onScroll, { passive: true })
+  raf = requestAnimationFrame(tick)
+  return () => {
+    window.removeEventListener("mousemove", move)
+    window.removeEventListener("scroll", onScroll)
+    cancelAnimationFrame(raf)
+  }
+}, [])
   const s = hover ? 80 : 14
   return (
     <div ref={ref} className="cursor" aria-hidden style={{ position: "fixed", left: 0, top: 0, zIndex: 200, pointerEvents: "none", mixBlendMode: hover ? "normal" : "difference" }}>
