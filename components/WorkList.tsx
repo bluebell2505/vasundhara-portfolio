@@ -31,7 +31,7 @@ export default function WorkList() {
   return (
     <section id="work" style={{ background: BG, color: "#EDEBE6", padding: "30px 30px 120px", minHeight: "100vh" }}>
       <div style={{ ...giant, fontSize: "27.5vw", marginLeft: -8, marginBottom: "5vw" }}><RevealText text="Work" by="char" stagger={0.09} /></div>
-      <div style={{ display: "inline-flex", border: "1px solid #EDEBE6", borderRadius: 999, padding: 3, marginBottom: 24, flexWrap: "wrap", ...micro }}>
+      <div className="pills" style={micro}>
         {cats.map((c) => (
           <button key={c} className={"pill" + (c === cat ? " on" : "")} onClick={() => setCat(c)} style={{ font: "inherit", letterSpacing: "inherit", textTransform: "inherit" }}>{c}</button>
         ))}

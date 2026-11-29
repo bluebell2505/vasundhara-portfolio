@@ -39,10 +39,14 @@
   },
 
   "awards": {
-    "heading": "Awards",
+    "heading": "Achievements & Certifications.",
     "items": [
       { "type": "Patent", "title": "Patent filed: CRISP-PQC", "text": "Resource-aware post-quantum cryptography for ATmega328P-class embedded systems, using ML-KEM (Kyber) with a number theoretic transform.", "year": "2026" },
       { "type": "Publication", "title": "12th IET International Symposium", "text": "Presented and published CNN-based Parkinson’s disease detection research on 2D MRI scans, reaching 0.89 AUC.", "year": "2025" },
+      { "type": "Certification", "title": "Oracle Certified GenAI Professional", "text": "Received the Best Paper Award for CNN-based Parkinson’s disease detection research.", "year": "2025" },
+      { "type": "Certification", "title": "Oracle Certified DevOps Professional", "text": "Received the Best Paper Award for CNN-based Parkinson’s disease detection research.", "year": "2025" },
+      { "type": "Certification", "title": "Oracle Certified Associate AI Foundation", "text": "Received the Best Paper Award for CNN-based Parkinson’s disease detection research.", "year": "2025" },
+      { "type": "Certification", "title": "IBM Certified Product Manager", "text": "Received the Best Paper Award for CNN-based Parkinson’s disease detection research.", "year": "2025" },
       { "type": "Entrepreneurship", "title": "2nd Position at Agnitio: A BPlan Competition", "text": "Bagged Cashprize, VC Mentorship and funding for Frangos.", "year": "2025" },
       { "type": "Entrepreneurship", "title": "2nd Position at Innovatio:A BPlan Competition", "text": "Bagged VC Mentorship and Cashprize", "year": "2025" }
     ]

@@ -169,7 +169,7 @@
         "RCSB PDB API"
       ],
       "summary": "A hybrid quantum-classical drug discovery platform that screens EGFR kinase inhibitor candidates with classical machine learning, applies scientist-defined constraints and objectives, and refines a shortlist using VQE, QAOA and annealing-based quantum modules.",
-      "preview": "/images/projects/qrucible-preview.png",
+      "preview": "/images/projects/qrucible_preview.png",
       "cover": "/images/projects/qrucible_cover.png",
       "banner": "/images/projects/qrucible-banner.png",
       "sections": [

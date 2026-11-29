@@ -35,7 +35,7 @@ export default function Loader() {
             <p style={micro}>Vasundhara Dixit</p>
             <p style={micro}>(Loading)</p>
           </div>
-          <p style={{ ...micro, position: "absolute", left: 30, bottom: 56 }}>AI &amp; Software Engineering</p>
+          <p className="ld-label" style={micro}>AI &amp; Software Engineering</p>
           <div style={{ position: "absolute", left: 30, right: 30, bottom: 30, height: 1, background: "rgba(237,235,230,.25)" }}>
             <div style={{ height: 1, width: n + "%", background: "#EDEBE6" }} />
           </div>

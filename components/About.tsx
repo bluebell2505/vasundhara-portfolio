@@ -13,7 +13,7 @@ export default function About() {
       <SectionBar l="(F)" c="About me" r="Pune, Maharashtra" color="#111" />
       <div className="about" style={{ flex: 1, marginTop: 70 }}>
         <div style={{ position: "relative", minHeight: 520 }}>
-          <div style={{ position: "absolute", inset: 0 }}><ProjectImg src={a.image} /></div>
+          <div style={{ position: "absolute", inset: 0 }}><ProjectImg src={a.image} style={{ objectPosition: "center 20%" }} /></div>
           <span style={{ ...micro, fontSize: 11, position: "absolute", right: 12, bottom: 14, color: "#EDEBE6" }}>{a.caption}</span>
         </div>
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", gap: 40 }}>
